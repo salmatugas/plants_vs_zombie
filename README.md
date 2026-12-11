@@ -65,9 +65,9 @@ g++ -std=c++11 main.cpp entity.cpp queue.cpp graph.cpp pvz.cpp -o pvz
 ./pvz          # Windows: pvz.exe
 
 
+```
 ## Contoh Penggunaan
 
-```
 === PVZ LANE DEFENSE ===
 1. Tanam plant
 2. Hapus plant
