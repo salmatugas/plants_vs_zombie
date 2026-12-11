@@ -48,9 +48,21 @@ Rumus ID petak: `1 + (lane - 1) * 5 + (column - 1)`.
 
 | File | Isi |
 |---|---|
-| `pvz.h` | Tipe data, ADT, dan deklarasi seluruh subprogram |
-| `pvz.cpp` | Implementasi Queue, Graph, dan logika permainan |
-| `main.cpp` | Menu console dan fungsi utama |
+| `entity.h` & `entity.cpp` | Konstanta global, enum, struct entitas (`Zombie`, `Plant`, `Cell`), dan konstruktor data |
+| `queue.h` & `queue.cpp` | ADT Queue (linked list) untuk antrean kemunculan zombie per wave |
+| `graph.h` & `graph.cpp` | ADT Graph (multi-list) untuk peta petak, edge `Movement`, dan edge `AttackRange` |
+| `pvz.h` & `pvz.cpp` | Header utama, state permainan (`GameManager`), serta logika turn dan wave |
+| `main.cpp` | Antarmuka menu console dan fungsi utama (`main`) |
+
+## Cara Menjalankan
+
+Membutuhkan compiler C++ yang mendukung C++11 atau lebih baru (misalnya g++ atau MinGW).
+
+```bash
+git clone [https://github.com/salmatugas/plants_vs_zombie.git](https://github.com/salmatugas/plants_vs_zombie.git)
+cd plants_vs_zombie
+g++ -std=c++11 main.cpp entity.cpp queue.cpp graph.cpp pvz.cpp -o pvz
+./pvz          # Windows: pvz.exe
 
 
 ## Contoh Penggunaan
