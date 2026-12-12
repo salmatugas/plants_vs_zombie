@@ -1,4 +1,3 @@
-# plants_vs_zombie
 # PvZ Lane Defense
 
 Replikasi mekanik **Zombie Wave dan Lane Defense** dari game *Plants vs. Zombies* dalam bentuk aplikasi console C++. Dibuat untuk Tugas Besar Struktur Data, Semester Ganjil 2026/2027, Telkom University.
