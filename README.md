@@ -62,7 +62,7 @@ git clone [https://github.com/salmatugas/plants_vs_zombie.git](https://github.co
 cd plants_vs_zombie
 g++ -std=c++11 main.cpp entity.cpp queue.cpp graph.cpp pvz.cpp -o pvz
 ./pvz          # Windows: pvz.exe
-
+```
 
 ```
 ## Contoh Penggunaan
