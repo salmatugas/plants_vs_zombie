@@ -103,7 +103,7 @@ Saat program pertama kali dijalankan, layar akan menampilkan **papan permainan k
    Ketik `0` kapan saja jika ingin menghentikan permainan dan keluar dari program.
 
 > **Tips:** Jika tidak sengaja mengetik huruf/simbol selain angka, program akan menampilkan peringatan `"Input harus berupa angka."` dan otomatis kembali ke menu utama—kamu tinggal mengulangi pilihan dengan benar.
-
+```
 
 ## Anggota Kelompok
 
