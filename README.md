@@ -63,10 +63,8 @@ cd plants_vs_zombie
 g++ -std=c++11 main.cpp entity.cpp queue.cpp graph.cpp pvz.cpp -o pvz
 ./pvz          # Windows: pvz.exe
 
-```
 
 
-```
 ## Panduan Bermain (Cara Menggunakan Program)
 
 Saat program pertama kali dijalankan, layar akan menampilkan **papan permainan kosong** (3 lane × 5 petak, dengan `[H]` sebagai rumah) diikuti oleh **Menu Utama**. Semua input harus berupa **angka** sesuai pilihan yang tersedia.
@@ -105,7 +103,6 @@ Saat program pertama kali dijalankan, layar akan menampilkan **papan permainan k
    Ketik `0` kapan saja jika ingin menghentikan permainan dan keluar dari program.
 
 > **Tips:** Jika tidak sengaja mengetik huruf/simbol selain angka, program akan menampilkan peringatan `"Input harus berupa angka."` dan otomatis kembali ke menu utama—kamu tinggal mengulangi pilihan dengan benar.
-```
 
 ## Anggota Kelompok
 
