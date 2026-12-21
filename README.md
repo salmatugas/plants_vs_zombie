@@ -63,9 +63,9 @@ cd plants_vs_zombie
 g++ -std=c++11 main.cpp entity.cpp queue.cpp graph.cpp pvz.cpp -o pvz
 ./pvz          # Windows: pvz.exe
 
-
-
 ```
+
+
 ```
 ## Panduan Bermain (Cara Menggunakan Program)
 
